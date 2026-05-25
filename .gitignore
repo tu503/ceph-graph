@@ -1,0 +1,3 @@
+ingest.redis
+__pycache__/
+*.pyc

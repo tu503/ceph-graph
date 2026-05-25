@@ -1,0 +1,6 @@
+=== rbd images in rbd-vm ===
+[]
+=== rbd images in kubernetes ===
+["csi-vol-05d8075d-6978-4582-b912-7bb83013b0bc","csi-vol-17dcf884-6ead-49b7-aac7-c9a96e329d1c","csi-vol-1f0f4bb6-8bab-4e0a-bdb1-d0b14a40a8f3","csi-vol-20623bde-a546-4ed4-a0d7-fb8e89696f03","csi-vol-3470684d-3547-4543-afa5-eb082d7ccf40","csi-vol-3d635345-ae0a-4ec4-9cb4-0e62cc29742d","csi-vol-508d9b24-cea6-4fb2-a98c-5b898f386eeb","csi-vol-5b5b2e59-06ee-4d71-a86a-9b765db6ffff","csi-vol-5f5e86a3-3bb4-447a-ada5-a6969b1861b2","csi-vol-62997b9a-3aa4-4a84-810e-c62cc1496a21","csi-vol-aab36555-8486-4e49-a014-745a12d512f1","csi-vol-cbb2abb9-f38f-4328-9c03-414878fcfbe5","csi-vol-d25b417b-89df-49ee-92d0-1fc458e0c0ac","csi-vol-d60245aa-8b0d-49bc-aefb-cc02dc9e3169","csi-vol-e6148e7d-c4fb-4c86-831a-d2f703ad12f4"]
+=== rbd images in rbd-ec ===
+[]

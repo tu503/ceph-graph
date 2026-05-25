@@ -1,0 +1,6 @@
+rbd_object_map.28b87c4e9996e
+rbd_directory
+rbd_info
+rbd_id.data-ec
+rbd_trash
+rbd_header.28b87c4e9996e
